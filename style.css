@@ -38,6 +38,14 @@ body{
   padding-top: 0px; 
 }
 
+#content h2 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#content p {
+  font-family: 'Verdana', Geneva, sans-serif;
+}
+
 #end{
   display: flex;
   flex-direction: row;
